@@ -1,0 +1,22 @@
+# secrets
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# caches / runtime
+hf_cache/
+qdrant_storage/
+*.log
+
+# ide
+.idea/
+.vscode/
+
+# OS / editor
+.DS_Store
+
+

@@ -1,0 +1,198 @@
+[
+  {
+    "id": "apple_001",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What are the main product categories Apple sells?"
+  },
+  {
+    "id": "apple_002",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What geographic segments does Apple report?"
+  },
+  {
+    "id": "apple_003",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What services does Apple offer to customers?"
+  },
+  {
+    "id": "apple_004",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What types of markets does Apple sell its products to?"
+  },
+  {
+    "id": "apple_005",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "How many employees does Apple report having?"
+  },
+  {
+    "id": "apple_006",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What are Apple's main distribution channels?"
+  },
+  {
+    "id": "apple_007",
+    "doc": "apple_10k",
+    "type": "summary",
+    "question": "What risks are associated with Apple's global supply chain?"
+  },
+  {
+    "id": "apple_008",
+    "doc": "apple_10k",
+    "type": "summary",
+    "question": "Why is innovation important for Apple's competitiveness?"
+  },
+  {
+    "id": "apple_009",
+    "doc": "apple_10k",
+    "type": "summary",
+    "question": "What macroeconomic factors could negatively affect Apple's business?"
+  },
+  {
+    "id": "apple_010",
+    "doc": "apple_10k",
+    "type": "definition",
+    "question": "What are forward-looking statements in Apple's 10-K report?"
+  },
+
+  {
+    "id": "msa_001",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "What is the purpose of the Microsoft Services Agreement?"
+  },
+  {
+    "id": "msa_002",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "Who owns the content that users upload to Microsoft services?"
+  },
+  {
+    "id": "msa_003",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "What responsibilities do users have when using Microsoft services?"
+  },
+  {
+    "id": "msa_004",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "What happens when a Microsoft account is closed?"
+  },
+  {
+    "id": "msa_005",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "What rules are included in Microsoft's Code of Conduct?"
+  },
+  {
+    "id": "msa_006",
+    "doc": "microsoft_services_agreement",
+    "type": "summary",
+    "question": "What rights does Microsoft obtain over user content?"
+  },
+  {
+    "id": "msa_007",
+    "doc": "microsoft_services_agreement",
+    "type": "summary",
+    "question": "How does Microsoft handle privacy and user data?"
+  },
+  {
+    "id": "msa_008",
+    "doc": "microsoft_services_agreement",
+    "type": "reasoning",
+    "question": "Why does Microsoft include a binding arbitration clause in its agreement?"
+  },
+
+  {
+    "id": "carpenter_001",
+    "doc": "carpenter_case",
+    "type": "definition",
+    "question": "What is cell-site location information (CSLI)?"
+  },
+  {
+    "id": "carpenter_002",
+    "doc": "carpenter_case",
+    "type": "fact",
+    "question": "How many location points were collected in Carpenter's case?"
+  },
+  {
+    "id": "carpenter_003",
+    "doc": "carpenter_case",
+    "type": "fact",
+    "question": "How did the government obtain Carpenter's location records?"
+  },
+  {
+    "id": "carpenter_004",
+    "doc": "carpenter_case",
+    "type": "summary",
+    "question": "What did the Supreme Court rule about accessing CSLI records?"
+  },
+  {
+    "id": "carpenter_005",
+    "doc": "carpenter_case",
+    "type": "reasoning",
+    "question": "Why did the Supreme Court say CSLI data raises privacy concerns?"
+  },
+  {
+    "id": "carpenter_006",
+    "doc": "carpenter_case",
+    "type": "reasoning",
+    "question": "Why did the Court reject applying the third-party doctrine to CSLI?"
+  },
+
+  {
+    "id": "cross_001",
+    "doc": "cross_document",
+    "type": "cross",
+    "question": "How do Apple's privacy considerations compare with the privacy concerns discussed in the Carpenter case?"
+  },
+  {
+    "id": "cross_002",
+    "doc": "cross_document",
+    "type": "cross",
+    "question": "How do Apple's business risks relate to the privacy issues discussed in the Carpenter case?"
+  },
+  {
+    "id": "cross_003",
+    "doc": "cross_document",
+    "type": "cross",
+    "question": "What similarities exist between Microsoft's privacy policies and the privacy principles discussed in the Carpenter decision?"
+  },
+  {
+    "id": "cross_004",
+    "doc": "cross_document",
+    "type": "cross",
+    "question": "How do legal privacy concerns in the Carpenter case relate to corporate privacy policies in the Microsoft Services Agreement?"
+  },
+
+  {
+    "id": "unanswerable_001",
+    "doc": "none",
+    "type": "unanswerable",
+    "question": "What is Apple's stock price in 2026?"
+  },
+  {
+    "id": "unanswerable_002",
+    "doc": "none",
+    "type": "unanswerable",
+    "question": "Who was the CEO of Microsoft when the Microsoft Services Agreement was first written?"
+  },
+  {
+    "id": "unanswerable_003",
+    "doc": "none",
+    "type": "unanswerable",
+    "question": "What programming language was used to build the Microsoft services mentioned in the agreement?"
+  },
+  {
+    "id": "unanswerable_004",
+    "doc": "none",
+    "type": "unanswerable",
+    "question": "What was Timothy Carpenter's exact home address?"
+  }
+]

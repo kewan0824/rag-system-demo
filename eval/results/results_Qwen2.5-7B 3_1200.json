@@ -1,0 +1,828 @@
+[
+  {
+    "id": "apple_001",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What are the main product categories Apple sells?",
+    "answer": "The main product categories Apple sells are smartphones, personal computers, tablets, wearables, and accessories. Specifically:\n\n- iPhones [1]\n- Macs [1]\n- iPads [1]\n- Wearables, which includes smartwatches, wireless headphones, and spatial computers [1]\n\nReferences:\n[1] apple 10-K-2025:9",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 9,
+        "preview": "periods of those fiscal years. Each of the terms the “Company” and “Apple” as used herein refers collectively to Apple Inc. and its wholly owned subsidiaries, unless otherwise stated. PART I Item 1 . Business Company Background The Company designs, manufactures and markets smartphones, personal comp…"
+      },
+      {
+        "idx": 2,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 8,
+        "preview": "l results may differ significantly from the results discussed in the forward-looking statements. Factors that might cause such differences include, but are not limited to, those discussed in Part I, Item 1 A of this Form 10-K under the heading “Risk Factors.” The Company assumes no obligation to rev…"
+      },
+      {
+        "idx": 3,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 56,
+        "preview": "or October 31, 2025 RONALD D. SUGAR /s/ Susan L. Wagner Director October 31, 2025 SUSAN L. WAGNER Apple Inc. | 2025 Form 10-K | 58 DESCRIPTION OF THE REGISTRANT’S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 As of September 27, 2025, Apple Inc. (“Apple” or the …"
+      }
+    ]
+  },
+  {
+    "id": "apple_002",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What geographic segments does Apple report?",
+    "answer": "I don't know. [1] [2] [3] The provided context does not explicitly mention the geographic segments that Apple reports.",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 0,
+        "preview": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 10-K (Mark One) ☒ ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the fiscal year ended September 27, 2025 or ☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EX…"
+      },
+      {
+        "idx": 2,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 75,
+        "preview": "d pursuant to Section 906 of the Sarbanes-Oxley Act of 2002, that the Annual Report of Apple Inc. on Form 10-K for the fiscal year ended September 27, 2025 fully complies with the requirements of Section 13 (a) or 15(d) of the Securities Exchange Act of 1934 and that information contained in such Fo…"
+      },
+      {
+        "idx": 3,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 9,
+        "preview": "periods of those fiscal years. Each of the terms the “Company” and “Apple” as used herein refers collectively to Apple Inc. and its wholly owned subsidiaries, unless otherwise stated. PART I Item 1 . Business Company Background The Company designs, manufactures and markets smartphones, personal comp…"
+      }
+    ]
+  },
+  {
+    "id": "apple_003",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What services does Apple offer to customers?",
+    "answer": "Based on the provided context, Apple offers a variety of related services along with its products. However, the specific services are not explicitly detailed in the given context [1] and [2]. Therefore, I don't know the full range of services offered by Apple to customers.\n\n[1] SOURCE: apple 10-K-2025:9\n[2] SOURCE: apple 10-K-2025:23",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 9,
+        "preview": "periods of those fiscal years. Each of the terms the “Company” and “Apple” as used herein refers collectively to Apple Inc. and its wholly owned subsidiaries, unless otherwise stated. PART I Item 1 . Business Company Background The Company designs, manufactures and markets smartphones, personal comp…"
+      },
+      {
+        "idx": 2,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 23,
+        "preview": "s and year-to-year comparisons between 2024 and 2023 are not included, and can be found in “Management’s Discussion and Analysis of Financial Condition and Results of Operations” in Part II, Item 7 of the Company’s Annual Report on Form 10-K for the fiscal year ended September 28, 2024. Product, Ser…"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 37,
+        "preview": "nalized. Cortana Services may allow you to access services, information or functionality provided by other Microsoft Services or Third-Party Apps and Services. The service-specific Terms of section 14 also apply to your use of applicable Microsoft Services accessed through Cortana Services. Cortana …"
+      }
+    ]
+  },
+  {
+    "id": "apple_004",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What types of markets does Apple sell its products to?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly state the types of markets that Apple sells its products to. The context describes the different product lines and sales regions for Apple, but it does not specify the types of markets, such as retail, online, or direct-to-consumer markets.",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 9,
+        "preview": "periods of those fiscal years. Each of the terms the “Company” and “Apple” as used herein refers collectively to Apple Inc. and its wholly owned subsidiaries, unless otherwise stated. PART I Item 1 . Business Company Background The Company designs, manufactures and markets smartphones, personal comp…"
+      },
+      {
+        "idx": 2,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 27,
+        "preview": "24 primarily due to higher net sales of iPhone and Services. The weakness in foreign currencies relative to the U.S. dollar had an unfavorable year-over-year impact on Americas net sales during 2025. Europe Europe net sales increased during 2025 compared to 2024 primarily due to higher net sales of …"
+      },
+      {
+        "idx": 3,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 21,
+        "preview": "l condition and operating results for that reporting period could be materially adversely affected. Item 4 . Mine Safety Disclosures Not applicable. Apple Inc. | 2025 Form 10-K | 18 PART II Item 5 . Market for Registrant’s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Sec…"
+      }
+    ]
+  },
+  {
+    "id": "apple_005",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "How many employees does Apple report having?",
+    "answer": "I don't know.\n\nThe provided context does not contain any specific information about the number of employees Apple reports having. [1] and [2] are related to financial disclosures and [3] lists product announcements for fiscal year 2025, but none of them mention employee numbers.",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 75,
+        "preview": "d pursuant to Section 906 of the Sarbanes-Oxley Act of 2002, that the Annual Report of Apple Inc. on Form 10-K for the fiscal year ended September 27, 2025 fully complies with the requirements of Section 13 (a) or 15(d) of the Securities Exchange Act of 1934 and that information contained in such Fo…"
+      },
+      {
+        "idx": 2,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 51,
+        "preview": "10-Q 10.2 6/27/09 10.3* Apple Inc. Non-Employee Director Stock Plan, as amended November 6, 2024. 10-Q 10.2 12/28/24 10.4* Apple Inc. 2014 Employee Stock Plan, as amended and restated as of October 1, 2017."
+      },
+      {
+        "idx": 3,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 23,
+        "preview": "s and year-to-year comparisons between 2024 and 2023 are not included, and can be found in “Management’s Discussion and Analysis of Financial Condition and Results of Operations” in Part II, Item 7 of the Company’s Annual Report on Form 10-K for the fiscal year ended September 28, 2024. Product, Ser…"
+      }
+    ]
+  },
+  {
+    "id": "apple_006",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What are Apple's main distribution channels?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly list Apple's main distribution channels. The text discusses Apple's product lines and some corporate documents, but it does not specify how these products are distributed.",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 18,
+        "preview": "e distribution channels outside the App Store. The Company has appealed the Commission’s Article 5 (4) decision. Also on April 23, 2025, the Commission issued preliminary findings in the Article 6 (4) Investigation. If the Commission makes a final determination in the Article 6"
+      },
+      {
+        "idx": 2,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 9,
+        "preview": "periods of those fiscal years. Each of the terms the “Company” and “Apple” as used herein refers collectively to Apple Inc. and its wholly owned subsidiaries, unless otherwise stated. PART I Item 1 . Business Company Background The Company designs, manufactures and markets smartphones, personal comp…"
+      },
+      {
+        "idx": 3,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 75,
+        "preview": "d pursuant to Section 906 of the Sarbanes-Oxley Act of 2002, that the Annual Report of Apple Inc. on Form 10-K for the fiscal year ended September 27, 2025 fully complies with the requirements of Section 13 (a) or 15(d) of the Securities Exchange Act of 1934 and that information contained in such Fo…"
+      }
+    ]
+  },
+  {
+    "id": "apple_007",
+    "doc": "apple_10k",
+    "type": "summary",
+    "question": "What risks are associated with Apple's global supply chain?",
+    "answer": "Based on the provided context, the risks associated with Apple's global supply chain include:\n\n1. Adverse macroeconomic conditions, such as slow growth, recession, high unemployment, inflation, tighter credit, higher interest rates, and currency fluctuations, which can impact consumer confidence and purchasing power [1].\n\n2. Potential tariffs and trade measures, such as those initiated under Section 232 of the Trade Expansion Act of 1962, which could lead to significant and restrictive government actions in response to trade disputes and conflicts [2].\n\nThese factors can significantly affect Apple's business operations, financial condition, and stock price [1]. \n\nI don't know. [The context does not explicitly state other specific risks for the global supply chain beyond macroeconomic and trade-related risks.]\n\n[1] apple 10-K-2025:11\n[2] apple 10-K-2025:13",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 11,
+        "preview": "on with Part II, Item 7 , “Management’s Discussion and Analysis of Financial Condition and Results of Operations” and the consolidated financial statements and accompanying notes in Part II, Item 8 , “Financial Statements and Supplementary Data” of this Form 10-K. Macroeconomic and Industry Risks Th…"
+      },
+      {
+        "idx": 2,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 13,
+        "preview": "changes could be made in the future, which may include additional sector-based tariffs or other measures. For example, the U.S. Department of Commerce has initiated an investigation under Section 232 of the Trade Expansion Act of 1962, as amended, into, among other things, imports of semiconductors,…"
+      },
+      {
+        "idx": 3,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 10,
+        "preview": "his Form 10-K is not incorporated by reference into this filing. Further, the Company’s references to website URLs are intended to be inactive textual references only. Apple Inc. | 2025 Form 10-K | 4 Item 1 A. Risk Factors The following summarizes factors that could have a material adverse effect on…"
+      }
+    ]
+  },
+  {
+    "id": "apple_008",
+    "doc": "apple_10k",
+    "type": "summary",
+    "question": "Why is innovation important for Apple's competitiveness?",
+    "answer": "I don't know.\n\nThe provided context does not discuss the importance of innovation for Apple's competitiveness. It contains information about Apple's fiscal year, product lines, and legal proceedings but does not address why innovation is crucial for the company's competitive edge. [1], [2], [3]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 8,
+        "preview": "l results may differ significantly from the results discussed in the forward-looking statements. Factors that might cause such differences include, but are not limited to, those discussed in Part I, Item 1 A of this Form 10-K under the heading “Risk Factors.” The Company assumes no obligation to rev…"
+      },
+      {
+        "idx": 2,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 9,
+        "preview": "periods of those fiscal years. Each of the terms the “Company” and “Apple” as used herein refers collectively to Apple Inc. and its wholly owned subsidiaries, unless otherwise stated. PART I Item 1 . Business Company Background The Company designs, manufactures and markets smartphones, personal comp…"
+      },
+      {
+        "idx": 3,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 16,
+        "preview": "views and discussions to the Board, as necessary, and recommends to the Board such actions as the Audit Committee deems appropriate. For a discussion of the Company’s cybersecurity-related risks, see Item 1 A of this Form 10-K under the heading “Risk Factors.” Item 2 . Properties The Company’s headq…"
+      }
+    ]
+  },
+  {
+    "id": "apple_009",
+    "doc": "apple_10k",
+    "type": "summary",
+    "question": "What macroeconomic factors could negatively affect Apple's business?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly list macroeconomic factors that could negatively affect Apple's business. The context mentions risk factors but does not specifically identify macroeconomic factors as requested in the question. [1], [2], [3]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 8,
+        "preview": "l results may differ significantly from the results discussed in the forward-looking statements. Factors that might cause such differences include, but are not limited to, those discussed in Part I, Item 1 A of this Form 10-K under the heading “Risk Factors.” The Company assumes no obligation to rev…"
+      },
+      {
+        "idx": 2,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 27,
+        "preview": "24 primarily due to higher net sales of iPhone and Services. The weakness in foreign currencies relative to the U.S. dollar had an unfavorable year-over-year impact on Americas net sales during 2025. Europe Europe net sales increased during 2025 compared to 2024 primarily due to higher net sales of …"
+      },
+      {
+        "idx": 3,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 10,
+        "preview": "his Form 10-K is not incorporated by reference into this filing. Further, the Company’s references to website URLs are intended to be inactive textual references only. Apple Inc. | 2025 Form 10-K | 4 Item 1 A. Risk Factors The following summarizes factors that could have a material adverse effect on…"
+      }
+    ]
+  },
+  {
+    "id": "apple_010",
+    "doc": "apple_10k",
+    "type": "definition",
+    "question": "What are forward-looking statements in Apple's 10-K report?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly define what forward-looking statements are in Apple's 10-K report. The closest reference is in Exhibit 31.1, where it mentions that the Company assumes no obligation to revise or update any forward-looking statements for any reason, except as required by law. However, this does not provide a definition or explanation of forward-looking statements. [1], [2], [3]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 68,
+        "preview": "nnual Report (Form 10-K) of Apple Inc. for the year ended September 27, 2025. /s/ Ernst & Young LLP San Jose, California October 31, 2025 Exhibit 31.1 CERTIFICATION I, Timothy D. Cook, certify that: 1. I have reviewed this annual report on Form 10-K of Apple Inc.; 2. Based on my knowledge, this repo…"
+      },
+      {
+        "idx": 2,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 8,
+        "preview": "l results may differ significantly from the results discussed in the forward-looking statements. Factors that might cause such differences include, but are not limited to, those discussed in Part I, Item 1 A of this Form 10-K under the heading “Risk Factors.” The Company assumes no obligation to rev…"
+      },
+      {
+        "idx": 3,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 71,
+        "preview": "2025 By: /s/ Timothy D. Cook Timothy D. Cook Chief Executive Officer Exhibit 31.2 CERTIFICATION I, Kevan Parekh, certify that: 1. I have reviewed this annual report on Form 10-K of Apple Inc.; 2. Based on my knowledge, this report does not contain any untrue statement of a material fact or omit to s…"
+      }
+    ]
+  },
+  {
+    "id": "msa_001",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "What is the purpose of the Microsoft Services Agreement?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly state the purpose of the Microsoft Services Agreement. It describes various sections of the agreement but does not provide a direct statement of its overall purpose. [1], [2], [3]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 10,
+        "preview": "es Agreement https://www.microsoft.com/en-us/servicesagreement/ 3/30 Using the Services & Support 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 4/30 4."
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 3,
+        "preview": "14268 words Microsoft Services Agreement IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 . IT AFFECTS HOW DISPUTES ARE RESOLVED. These terms (“Terms”) cover the use of those Microsoft consu…"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 24,
+        "preview": "icrosoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 7/30 Payment Terms 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 8/30 9."
+      }
+    ]
+  },
+  {
+    "id": "msa_002",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "Who owns the content that users upload to Microsoft services?",
+    "answer": "According to the context provided [1], the content that users upload to Microsoft services is owned by the users. The text states, \"We don’t claim ownership of Your Content. Your Content remains yours and you are responsible for it.\" [1]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 7,
+        "preview": "separate notice and request your consent as referenced in the Privacy Statement. 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 2/30 Your Content 2. Your Content. Many of our Services allow you to create, store or share Your Content or receive materi…"
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 34,
+        "preview": "n you download through any Store owned or operated by Microsoft or its affiliates (excluding the Office Store). For clarity, these Terms cover the use of, and services provided by, Microsoft Services. Section 5"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 23,
+        "preview": "rough certain Stores owned or operated by Microsoft or its affiliates (including, but not limited to the Office Store, Microsoft Store on Windows and Microsoft Store on Xbox) are subject to section 14 .b.i below. a. If you comply with these Terms, we grant you the right to install and use one copy o…"
+      }
+    ]
+  },
+  {
+    "id": "msa_003",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "What responsibilities do users have when using Microsoft services?",
+    "answer": "Based on the provided context, users of Microsoft services have the following responsibilities:\n\n1. Regularly backup their content and data stored on the Services or using Third-Party Apps and Services to avoid potential loss due to outages [1].\n\n2. Agree to changes in the terms of service and continue using the Services only after acknowledging the new terms [2].\n\n3. Keep their software up to date, as updates may be required to continue using the Services [2].\n\nThese responsibilities are outlined in the Microsoft Services Agreement [1][2]. [3] provides a general overview of the agreement and does not explicitly list user responsibilities but sets the context for the terms of service.",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 18,
+        "preview": "any issues arising out of your use of them. Microsoft is not responsible or liable to you or others for information or services provided by any Third-Party Apps and Services. Service Availability 6. Service Availability. a. The Services, Third-Party Apps and Services, or material or products offered…"
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 20,
+        "preview": "Third-Party Apps and Services. 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 6/30 Updates to the Services or Software, and Changes to These Terms 7. Updates to the Services or Software, and Changes to These Terms. a. We may change these Terms at any…"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 3,
+        "preview": "14268 words Microsoft Services Agreement IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 . IT AFFECTS HOW DISPUTES ARE RESOLVED. These terms (“Terms”) cover the use of those Microsoft consu…"
+      }
+    ]
+  },
+  {
+    "id": "msa_004",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "What happens when a Microsoft account is closed?",
+    "answer": "When a Microsoft account is closed, a few things happen:\n1. Your right to use the Microsoft account to access the Services stops immediately.\n2. Data or Your Content associated with your Microsoft account will be deleted or disassociated (unless required by law to keep it, return it, or transfer it).\n3. You may lose access to products you've acquired.\n\n[1], [2]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 14,
+        "preview": "o be bound by these Terms and are responsible for all use of the Microsoft account or Services, including purchases, whether the minor’s account is now open or created later. iv. Closing Your Account. 1. You can cancel specific Services or close your Microsoft account at any time and for any reason.…"
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 15,
+        "preview": "ease see section 4 .a.iv.2 below for an explanation as to what happens when your Microsoft account is closed. Logging back in during the suspension period will reactivate your Microsoft account. 2. If your Microsoft account is closed (whether by you or us), a few things happen. First, your right to …"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 12,
+        "preview": "link/p/?linkid=2086738 or in an offer for a paid portion of the Services. If you don’t sign in during this time, we will assume your Microsoft account is inactive and will close it for you. Please see section 4"
+      }
+    ]
+  },
+  {
+    "id": "msa_005",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "What rules are included in Microsoft's Code of Conduct?",
+    "answer": "Microsoft's Code of Conduct includes the following rules when using the Services, including AI services that make decisions or take actions with varying levels of human intervention:\n\ni. Do not do anything illegal, or try to generate or share content that is illegal.\nii. Do not engage in any activity that exploits, harms, or threatens to harm children.\niii. Do not send spam or engage in phishing, or try to generate or distribute malware.\n\nSpam is defined as unwanted or unsolicited bulk email, postings, contact requests, SMS (text messages), instant messages, or similar electronic communications. Phishing is defined as sending emails or other electronic communications to fraudulently or unlawfully induce recipients to reveal personal or sensitive information, such as passwords, dates of birth, Social Security numbers, passport numbers, credit card information, or financial information.\n\n[2]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 8,
+        "preview": "s in the How to contact us section (https://privacy.microsoft.com/privacystatement#mainhowtocontactusmodule) or by using our web form (https://go.microsoft.com/fwlink/?linkid=2126612). Code of Conduct 3."
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 9,
+        "preview": "n the How to contact us section (https://privacy.microsoft.com/privacystatement#mainhowtocontactusmodule) or by using our web form (https://go.microsoft.com/fwlink/?linkid=2126612). Code of Conduct 3. Code of Conduct. You are accountable for your conduct and content when using the Services. a. By ag…"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 56,
+        "preview": "these Terms. ONLY INQUIRIES RELEVANT TO THIS PROCEDURE WILL RECEIVE A RESPONSE. Microsoft uses the processes set out in Title 17, United States Code, Section 512 , and, where applicable, Chapter III of Regulation (EU) 2022/2065, to respond to notices of copyright infringement. In appropriate circums…"
+      }
+    ]
+  },
+  {
+    "id": "msa_006",
+    "doc": "microsoft_services_agreement",
+    "type": "summary",
+    "question": "What rights does Microsoft obtain over user content?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "msa_007",
+    "doc": "microsoft_services_agreement",
+    "type": "summary",
+    "question": "How does Microsoft handle privacy and user data?",
+    "answer": "Based on the provided context, Microsoft handles privacy and user data by:\n\n1. Directing users to read the Microsoft Privacy Statement for details on data collection, use, and legal bases for processing [1].\n2. Requiring consent for certain data uses as specified in the Privacy Statement.\n3. Not claiming ownership of user content [2].\n4. Informing users about the potential sharing and use of their content by others when they share it through the Services [2].\n\nMicrosoft does not provide specific details on their internal data handling practices, but they rely on users agreeing to the Privacy Statement and terms of service, which outline their data practices [1, 2]. For interactions with third-party apps and services, users are directed to read the third-party policies [3]. \n\n[1] Microsoft Services Agreement:5\n[2] Microsoft Services Agreement:7\n[3] Microsoft Services Agreement:16",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 5,
+        "preview": "AI Experiences AI Services Communications Services Binding Arbitration and Class Action Waiver Miscellaneous NOTICES STANDARD APPLICATION LICENSE TERMS Covered Services Your Privacy 1. Your Privacy. Your privacy is important to us. Please read the Microsoft Privacy Statement (https://go.microsoft.co…"
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 7,
+        "preview": "separate notice and request your consent as referenced in the Privacy Statement. 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 2/30 Your Content 2. Your Content. Many of our Services allow you to create, store or share Your Content or receive materi…"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 16,
+        "preview": "oducts you’ve acquired. If you have canceled your Microsoft account and have no other account able to access the Services your Services may be canceled immediately. Using Third-Party Apps and Services 5. Using Third-Party Apps and Services. The Services may allow you to access or acquire products, s…"
+      }
+    ]
+  },
+  {
+    "id": "msa_008",
+    "doc": "microsoft_services_agreement",
+    "type": "reasoning",
+    "question": "Why does Microsoft include a binding arbitration clause in its agreement?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly state why Microsoft includes a binding arbitration clause in its agreement. The context only describes the arbitration process and its application, but does not provide the reasoning behind including such a clause.",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 1,
+        "preview": "Published: July 30, 2025 Effective: September 30, 2025 Introduction to the Microsoft Services Agreement The Microsoft Services Agreement is an agreement between you and Microsoft (or one of its affiliates) that governs your use of Microsoft consumer online products and services. We understand that y…"
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 44,
+        "preview": "ww.microsoft.com/en-us/servicesagreement/ 20/30 Binding Arbitration and Class Action Waiver 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 21/30 15. Binding Arbitration and Class Action Waiver If You Live In (or, If a Business, Your Principal Place o…"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 51,
+        "preview": "on 15 .b. If you do, the most recent version of section 15 before the change you rejected will apply. g. Severability. If, after exhaustion of all appeals, a court finds any part of this section 15 unenforceable as to any claim or request for a remedy, then the parties agree to arbitrate all claims …"
+      }
+    ]
+  },
+  {
+    "id": "carpenter_001",
+    "doc": "carpenter_case",
+    "type": "definition",
+    "question": "What is cell-site location information (CSLI)?",
+    "answer": "Cell-site location information (CSLI) is a time-stamped record generated each time a phone connects to a cell site, as phones perform their functions by continuously connecting to a set of radio antennas called cell sites [1].",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "phone location privacy",
+        "chunk_id": 1,
+        "preview": "1 (Slip Opinion) OCTOBER TERM, 2017 Syllabus NOTE: Where it is feasible, a syllabus (headnote) will be released, as is being done in connection with this case, at the time the opinion is issued. The syllabus constitutes no part of the opinion of the Court but has been prepared by the Reporter of Dec…"
+      },
+      {
+        "idx": 2,
+        "source_id": "phone location privacy",
+        "chunk_id": 20,
+        "preview": "read to mean “any violation of a reasonable expectation of privacy.” Thus, the Telecommunications Act is insufficient be­ cause it does not give Carpenter a property right in the cell-site records. Section 222"
+      },
+      {
+        "idx": 3,
+        "source_id": "phone location privacy",
+        "chunk_id": 21,
+        "preview": "an “any violation of a reasonable expectation of privacy.” Thus, the Telecommunications Act is insufficient be­ cause it does not give Carpenter a property right in the cell-site records. Section 222 , titled “Privacy of customer information,” protects customers’ privacy by preventing cell-phone com…"
+      }
+    ]
+  },
+  {
+    "id": "carpenter_002",
+    "doc": "carpenter_case",
+    "type": "fact",
+    "question": "How many location points were collected in Carpenter's case?",
+    "answer": "I don't know. [1] [2] [3] The provided context does not contain any information about the number of location points collected in Carpenter's case.",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "phone location privacy",
+        "chunk_id": 16,
+        "preview": "389 U. S., at 348. The Court concluded that this was a “search” because the officers “violated the privacy upon which [the defendant] justifiably relied while using the telephone booth.” Id., at 353. Although the device did not physically penetrate the booth, the Court overruled Olmstead and held th…"
+      },
+      {
+        "idx": 2,
+        "source_id": "phone location privacy",
+        "chunk_id": 3,
+        "preview": "med, holding that Carpen­ ter lacked a reasonable expectation of privacy in the location infor­ mation collected by the FBI because he had shared that information with his wireless carriers. Held: 1. The Government’s acquisition of Carpenter’s cell-site records was a Fourth Amendment search. Pp. 4–1…"
+      },
+      {
+        "idx": 3,
+        "source_id": "phone location privacy",
+        "chunk_id": 17,
+        "preview": "rn upon the 4 CARPENTER v. UNITED STATES THOMAS, J., dissenting presence or absence of a physical intrusion.” 389 U. S., at 353. The Court did not explain what should replace Olmstead’s physical-intrusion requirement. It simply asserted that “the Fourth Amendment protects people, not places” and “wh…"
+      }
+    ]
+  },
+  {
+    "id": "carpenter_003",
+    "doc": "carpenter_case",
+    "type": "fact",
+    "question": "How did the government obtain Carpenter's location records?",
+    "answer": "The government obtained Carpenter's location records pursuant to a court order under the Stored Communications Act. The order required the Government to show \"reasonable grounds\" for believing that the records were \"relevant and material to an ongoing investigation.\" This showing was noted to fall \"well short of the probable cause required for a warrant\" [2].",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "phone location privacy",
+        "chunk_id": 3,
+        "preview": "med, holding that Carpen­ ter lacked a reasonable expectation of privacy in the location infor­ mation collected by the FBI because he had shared that information with his wireless carriers. Held: 1. The Government’s acquisition of Carpenter’s cell-site records was a Fourth Amendment search. Pp. 4–1…"
+      },
+      {
+        "idx": 2,
+        "source_id": "phone location privacy",
+        "chunk_id": 5,
+        "preview": "address other business rec­ ords that might incidentally reveal location information; and does not consider other collection techniques involving foreign affairs or na­ tional security. Pp. 17–18. 2. The Government did not obtain a warrant supported by proba­ ble cause before acquiring Carpenter’s c…"
+      },
+      {
+        "idx": 3,
+        "source_id": "phone location privacy",
+        "chunk_id": 20,
+        "preview": "read to mean “any violation of a reasonable expectation of privacy.” Thus, the Telecommunications Act is insufficient be­ cause it does not give Carpenter a property right in the cell-site records. Section 222"
+      }
+    ]
+  },
+  {
+    "id": "carpenter_004",
+    "doc": "carpenter_case",
+    "type": "summary",
+    "question": "What did the Supreme Court rule about accessing CSLI records?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly state what the Supreme Court ruled about accessing CSLI records. It discusses arguments about whether a warrant is necessary and the nature of subpoenas under the Stored Communications Act, but it does not cite an explicit Supreme Court ruling on the matter. [1], [2], and [3] focus on legal arguments and do not report the final ruling.",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "phone location privacy",
+        "chunk_id": 11,
+        "preview": "e might be pertinent to an ongoing investigation—a “gigan­ tic” departure from the probable cause rule, as the Gov­ ernment explained below. App. 34. Consequently, an order issued under Section 2703 (d) of the Act is not a permissible mechanism for accessing historical cell-site records. Before comp…"
+      },
+      {
+        "idx": 2,
+        "source_id": "phone location privacy",
+        "chunk_id": 9,
+        "preview": "ted a Fourth Amendment challenge to the records collection. For one, Miller could “assert neither ownership nor possession” of the docu­ ments; they were “business records of the banks.” Id., at 440. For another, the nature of those records confirmed Miller’s limited expectation of privacy, because …"
+      },
+      {
+        "idx": 3,
+        "source_id": "phone location privacy",
+        "chunk_id": 13,
+        "preview": "tructive” search subject to Fourth Amendment constraints, need not comply with the procedures applicable to warrants—even when challenged by the person to whom the records belong. Id., at 202, 208. Rather, a subpoena complies with the Fourth Amendment’s reasonableness requirement so long as it is “‘…"
+      }
+    ]
+  },
+  {
+    "id": "carpenter_005",
+    "doc": "carpenter_case",
+    "type": "reasoning",
+    "question": "Why did the Supreme Court say CSLI data raises privacy concerns?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly state why the Supreme Court said CSLI data raises privacy concerns. The context discusses various aspects of the Court's reasoning but does not provide a direct explanation for the privacy concerns regarding CSLI data. [1], [2], [3]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "phone location privacy",
+        "chunk_id": 31,
+        "preview": ". But then it tells us that access to seven days’ worth of information does trig­ ger Fourth Amendment scrutiny—even though here the carrier “produced only two days of records.” Ante, at 11, n. 3. Why is the relevant fact the seven days of information the government asked for instead of the two days…"
+      },
+      {
+        "idx": 2,
+        "source_id": "phone location privacy",
+        "chunk_id": 11,
+        "preview": "e might be pertinent to an ongoing investigation—a “gigan­ tic” departure from the probable cause rule, as the Gov­ ernment explained below. App. 34. Consequently, an order issued under Section 2703 (d) of the Act is not a permissible mechanism for accessing historical cell-site records. Before comp…"
+      },
+      {
+        "idx": 3,
+        "source_id": "phone location privacy",
+        "chunk_id": 9,
+        "preview": "ted a Fourth Amendment challenge to the records collection. For one, Miller could “assert neither ownership nor possession” of the docu­ ments; they were “business records of the banks.” Id., at 440. For another, the nature of those records confirmed Miller’s limited expectation of privacy, because …"
+      }
+    ]
+  },
+  {
+    "id": "carpenter_006",
+    "doc": "carpenter_case",
+    "type": "reasoning",
+    "question": "Why did the Court reject applying the third-party doctrine to CSLI?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly state why the Court rejected applying the third-party doctrine to CSLI. The context discusses the Katz test, the Fourth Amendment, and some historical cases like Boyd v. United States, but it does not directly address the rejection of the third-party doctrine in relation to CSLI. [1], [2], [3]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "phone location privacy",
+        "chunk_id": 23,
+        "preview": "The relevant rule de­ pended on context. See Acevedo, supra, at 583–584 (opin­ ion of Scalia, J.); Amar, Fourth Amendment First Princi­ ples, 107 Harv. L. Rev. 757, 763–770 (1994); Davies 738– 739. In cases like this one, a subpoena for third-party documents was not a “search” to begin with, and the…"
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 51,
+        "preview": "on 15 .b. If you do, the most recent version of section 15 before the change you rejected will apply. g. Severability. If, after exhaustion of all appeals, a court finds any part of this section 15 unenforceable as to any claim or request for a remedy, then the parties agree to arbitrate all claims …"
+      },
+      {
+        "idx": 3,
+        "source_id": "phone location privacy",
+        "chunk_id": 27,
+        "preview": "STATES ALITO, J., dissenting (2010); Printz v. United States, 521 U. S. 898, 905 (1997). Yet none has been brought to our attention. C Of course, our jurisprudence has not stood still since 1791. We now evaluate subpoenas duces tecum and other forms of compulsory document production under the Fourth…"
+      }
+    ]
+  },
+  {
+    "id": "cross_001",
+    "doc": "cross_document",
+    "type": "cross",
+    "question": "How do Apple's privacy considerations compare with the privacy concerns discussed in the Carpenter case?",
+    "answer": "I don't know.\n\nThe provided context does not contain any direct comparison between Apple's privacy considerations and the privacy concerns discussed in the Carpenter case. The context primarily discusses the Fourth Amendment's application to cell-site records and the Telecommunications Act's privacy provisions. Therefore, there is insufficient information to make a comparison as requested.",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "phone location privacy",
+        "chunk_id": 3,
+        "preview": "med, holding that Carpen­ ter lacked a reasonable expectation of privacy in the location infor­ mation collected by the FBI because he had shared that information with his wireless carriers. Held: 1. The Government’s acquisition of Carpenter’s cell-site records was a Fourth Amendment search. Pp. 4–1…"
+      },
+      {
+        "idx": 2,
+        "source_id": "phone location privacy",
+        "chunk_id": 17,
+        "preview": "rn upon the 4 CARPENTER v. UNITED STATES THOMAS, J., dissenting presence or absence of a physical intrusion.” 389 U. S., at 353. The Court did not explain what should replace Olmstead’s physical-intrusion requirement. It simply asserted that “the Fourth Amendment protects people, not places” and “wh…"
+      },
+      {
+        "idx": 3,
+        "source_id": "phone location privacy",
+        "chunk_id": 21,
+        "preview": "an “any violation of a reasonable expectation of privacy.” Thus, the Telecommunications Act is insufficient be­ cause it does not give Carpenter a property right in the cell-site records. Section 222 , titled “Privacy of customer information,” protects customers’ privacy by preventing cell-phone com…"
+      }
+    ]
+  },
+  {
+    "id": "cross_002",
+    "doc": "cross_document",
+    "type": "cross",
+    "question": "How do Apple's business risks relate to the privacy issues discussed in the Carpenter case?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly discuss Apple's business risks in relation to the privacy issues raised in the Carpenter case. The context mentions risk factors for Apple Inc. but does not connect them to the specific privacy concerns regarding the Carpenter case. [1], [2]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 10,
+        "preview": "his Form 10-K is not incorporated by reference into this filing. Further, the Company’s references to website URLs are intended to be inactive textual references only. Apple Inc. | 2025 Form 10-K | 4 Item 1 A. Risk Factors The following summarizes factors that could have a material adverse effect on…"
+      },
+      {
+        "idx": 2,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 16,
+        "preview": "views and discussions to the Board, as necessary, and recommends to the Board such actions as the Audit Committee deems appropriate. For a discussion of the Company’s cybersecurity-related risks, see Item 1 A of this Form 10-K under the heading “Risk Factors.” Item 2 . Properties The Company’s headq…"
+      },
+      {
+        "idx": 3,
+        "source_id": "phone location privacy",
+        "chunk_id": 3,
+        "preview": "med, holding that Carpen­ ter lacked a reasonable expectation of privacy in the location infor­ mation collected by the FBI because he had shared that information with his wireless carriers. Held: 1. The Government’s acquisition of Carpenter’s cell-site records was a Fourth Amendment search. Pp. 4–1…"
+      }
+    ]
+  },
+  {
+    "id": "cross_003",
+    "doc": "cross_document",
+    "type": "cross",
+    "question": "What similarities exist between Microsoft's privacy policies and the privacy principles discussed in the Carpenter decision?",
+    "answer": "I don't know.\n\nThe provided context does not contain information about the similarities between Microsoft's privacy policies and the privacy principles discussed in the Carpenter decision. The context only mentions Microsoft's privacy statement and a brief excerpt about the Carpenter decision, but does not provide a direct comparison or explicit details needed to answer the question. [1], [2]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 5,
+        "preview": "AI Experiences AI Services Communications Services Binding Arbitration and Class Action Waiver Miscellaneous NOTICES STANDARD APPLICATION LICENSE TERMS Covered Services Your Privacy 1. Your Privacy. Your privacy is important to us. Please read the Microsoft Privacy Statement (https://go.microsoft.co…"
+      },
+      {
+        "idx": 2,
+        "source_id": "phone location privacy",
+        "chunk_id": 3,
+        "preview": "med, holding that Carpen­ ter lacked a reasonable expectation of privacy in the location infor­ mation collected by the FBI because he had shared that information with his wireless carriers. Held: 1. The Government’s acquisition of Carpenter’s cell-site records was a Fourth Amendment search. Pp. 4–1…"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 6,
+        "preview": "ide separate notice and request your consent as referenced in the Privacy Statement. 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 2/30 Your Content 2."
+      }
+    ]
+  },
+  {
+    "id": "cross_004",
+    "doc": "cross_document",
+    "type": "cross",
+    "question": "How do legal privacy concerns in the Carpenter case relate to corporate privacy policies in the Microsoft Services Agreement?",
+    "answer": "I don't know.\n\nThe provided context does not contain information about how legal privacy concerns in the Carpenter case relate to corporate privacy policies in the Microsoft Services Agreement. The context discusses the Microsoft Services Agreement's reference to a Privacy Statement and mentions the Carpenter case, but it does not draw a direct comparison or connection between the two. [1], [2]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 5,
+        "preview": "AI Experiences AI Services Communications Services Binding Arbitration and Class Action Waiver Miscellaneous NOTICES STANDARD APPLICATION LICENSE TERMS Covered Services Your Privacy 1. Your Privacy. Your privacy is important to us. Please read the Microsoft Privacy Statement (https://go.microsoft.co…"
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 6,
+        "preview": "ide separate notice and request your consent as referenced in the Privacy Statement. 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 2/30 Your Content 2."
+      },
+      {
+        "idx": 3,
+        "source_id": "phone location privacy",
+        "chunk_id": 3,
+        "preview": "med, holding that Carpen­ ter lacked a reasonable expectation of privacy in the location infor­ mation collected by the FBI because he had shared that information with his wireless carriers. Held: 1. The Government’s acquisition of Carpenter’s cell-site records was a Fourth Amendment search. Pp. 4–1…"
+      }
+    ]
+  },
+  {
+    "id": "unanswerable_001",
+    "doc": "none",
+    "type": "unanswerable",
+    "question": "What is Apple's stock price in 2026?",
+    "answer": "I don't know.\n\nThe provided context does not contain any information about Apple's stock price in 2026. The closest relevant information is found in the 10-K filings, but they only extend up to the fiscal year ending September 27, 2025 [3].",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 22,
+        "preview": "$ 132 $ 136 $ 155 $ 208 $ 234 S&P 500 Index $ 100 $ 137 $ 115 $ 136 $ 185 $ 217 Dow Jones U.S. Technology Total Stock Market Index $ 100 $ 147 $ 107 $ 147 $ 220 $ 287 Item 6 . [Reserved] Apple Inc. | 2025 Form 10-K | 20 Item 7 . Management’s Discussion and Analysis of Financial Condition and Results…"
+      },
+      {
+        "idx": 2,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 56,
+        "preview": "or October 31, 2025 RONALD D. SUGAR /s/ Susan L. Wagner Director October 31, 2025 SUSAN L. WAGNER Apple Inc. | 2025 Form 10-K | 58 DESCRIPTION OF THE REGISTRANT’S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 As of September 27, 2025, Apple Inc. (“Apple” or the …"
+      },
+      {
+        "idx": 3,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 21,
+        "preview": "l condition and operating results for that reporting period could be materially adversely affected. Item 4 . Mine Safety Disclosures Not applicable. Apple Inc. | 2025 Form 10-K | 18 PART II Item 5 . Market for Registrant’s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Sec…"
+      }
+    ]
+  },
+  {
+    "id": "unanswerable_002",
+    "doc": "none",
+    "type": "unanswerable",
+    "question": "Who was the CEO of Microsoft when the Microsoft Services Agreement was first written?",
+    "answer": "I don't know. [1] [2] [3]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 10,
+        "preview": "es Agreement https://www.microsoft.com/en-us/servicesagreement/ 3/30 Using the Services & Support 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 4/30 4."
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 24,
+        "preview": "icrosoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 7/30 Payment Terms 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 8/30 9."
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 19,
+        "preview": "ng Third-Party Apps and Services. 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 6/30 Updates to the Services or Software, and Changes to These Terms 7."
+      }
+    ]
+  },
+  {
+    "id": "unanswerable_003",
+    "doc": "none",
+    "type": "unanswerable",
+    "question": "What programming language was used to build the Microsoft services mentioned in the agreement?",
+    "answer": "I don't know. [1] [2] [3]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 10,
+        "preview": "es Agreement https://www.microsoft.com/en-us/servicesagreement/ 3/30 Using the Services & Support 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 4/30 4."
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 24,
+        "preview": "icrosoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 7/30 Payment Terms 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 8/30 9."
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 19,
+        "preview": "ng Third-Party Apps and Services. 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 6/30 Updates to the Services or Software, and Changes to These Terms 7."
+      }
+    ]
+  },
+  {
+    "id": "unanswerable_004",
+    "doc": "none",
+    "type": "unanswerable",
+    "question": "What was Timothy Carpenter's exact home address?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  }
+]

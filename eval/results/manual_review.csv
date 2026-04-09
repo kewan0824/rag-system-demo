@@ -1,0 +1,132 @@
+﻿id,doc,type,question,answer,num_citations,citation_sources,contains_idk,expected_behavior,answer_correct,citation_ok,hallucination,notes
+apple_001,apple_10k,fact,What are the main product categories Apple sells?,"Based on the provided context, the main product categories Apple sells are:
+
+1. iPhones (Source: [1] Apple 10-K-2025:9)
+2. Mac (Source: [1] Apple 10-K-2025:9)
+3. iPads (Source: [1] Apple 10-K-2025:9, [4] Apple 10-K-2025:23)
+4. Apple Watches (Source: [4] Apple 10-K-2025:23)
+5. Services (Source: [5] Apple 10-K-2025:27)
+
+Note that the context also mentions ""wearables and accessories"", but it does not provide specific product categories under this category.",5,apple 10-K-2025:9; apple 10-K-2025:8; apple 10-K-2025:56; apple 10-K-2025:23; apple 10-K-2025:27,0,,,,,
+apple_002,apple_10k,fact,What geographic segments does Apple report?,"I don't know.
+
+There is no information in the provided context that specifies the geographic segments that Apple reports on. The context only mentions the company's products, financial statements, and executive certifications, but does not mention geographic segments.",5,apple 10-K-2025:0; apple 10-K-2025:75; apple 10-K-2025:9; apple 10-K-2025:8; apple 10-K-2025:71,1,,,,,
+apple_003,apple_10k,fact,What services does Apple offer to customers?,"I don't know.
+
+The provided context only mentions Apple's products and services, but it does not explicitly state the services offered to customers. It provides information about Apple's products, such as iPhones, Macs, iPads, and wearables, but it does not describe any specific services offered to customers. 
+
+The context does mention the Microsoft Services Agreement, which provides information about Microsoft's services, but it does not pertain to Apple.",5,apple 10-K-2025:9; apple 10-K-2025:23; Microsoft Services Agreement:37; Microsoft Services Agreement:36; Microsoft Services Agreement:16,1,,,,,
+apple_004,apple_10k,fact,What types of markets does Apple sell its products to?,"The types of markets that Apple sells its products to are not explicitly stated in the provided context. However, based on the information provided in [2] SOURCE: apple 10-K-2025:27, it appears that Apple sells its products to various geographic markets, including:
+
+* Americas
+* Europe
+* Greater China
+* Japan
+* Rest of Asia Pacific
+
+These markets are mentioned in the context of net sales by region, but the types of markets (e.g. consumer, enterprise, etc.) are not specified.
+
+ANSWER: I don't know.",5,apple 10-K-2025:9; apple 10-K-2025:27; apple 10-K-2025:21; apple 10-K-2025:16; apple 10-K-2025:56,1,,,,,
+apple_005,apple_10k,fact,How many employees does Apple report having?,I don't know.,5,apple 10-K-2025:75; apple 10-K-2025:51; apple 10-K-2025:23; apple 10-K-2025:20; apple 10-K-2025:42,1,,,,,
+apple_006,apple_10k,fact,What are Apple's main distribution channels?,I don't know.,5,apple 10-K-2025:18; apple 10-K-2025:9; apple 10-K-2025:75; apple 10-K-2025:23; apple 10-K-2025:16,1,,,,,
+apple_007,apple_10k,summary,What risks are associated with Apple's global supply chain?,"I don't know what specific risks are associated with Apple's global supply chain based on the provided context. However, I can identify some general risks mentioned in the context:
+
+* Macroeconomic and industry risks [1]
+* Global supply chain risks [1]
+* Trade-related risks, such as tariffs and retaliatory measures [2]
+
+But I couldn't find any specific information on the risks associated with Apple's global supply chain.",5,apple 10-K-2025:11; apple 10-K-2025:13; apple 10-K-2025:10; apple 10-K-2025:20; apple 10-K-2025:8,1,,,,,
+apple_008,apple_10k,summary,Why is innovation important for Apple's competitiveness?,I don't know. The context provided does not mention the importance of innovation for Apple's competitiveness.,5,apple 10-K-2025:8; apple 10-K-2025:9; apple 10-K-2025:16; apple 10-K-2025:75; apple 10-K-2025:23,1,,,,,
+apple_009,apple_10k,summary,What macroeconomic factors could negatively affect Apple's business?,"I don't know.
+
+The context provided discusses Apple's financial performance, risk factors, and management's discussion and analysis of financial condition and results of operations, but it does not explicitly mention macroeconomic factors that could negatively affect Apple's business.",5,apple 10-K-2025:8; apple 10-K-2025:27; apple 10-K-2025:10; apple 10-K-2025:75; apple 10-K-2025:5,1,,,,,
+apple_010,apple_10k,definition,What are forward-looking statements in Apple's 10-K report?,"According to the provided context [2], forward-looking statements in Apple's 10-K report are defined as:
+
+""Forward-looking statements may differ significantly from the results discussed in the forward-looking statements. Factors that might cause such differences include, but are not limited to, those discussed in Part I, Item 1 A of this Form 10-K under the heading “Risk Factors.”""
+
+Additionally, it is stated that ""The Company assumes no obligation to revise or update any forward-looking statements for any reason, except as required by law."" [2]",5,apple 10-K-2025:68; apple 10-K-2025:8; apple 10-K-2025:71; apple 10-K-2025:42; apple 10-K-2025:75,0,,,,,
+msa_001,microsoft_services_agreement,fact,What is the purpose of the Microsoft Services Agreement?,"According to the Microsoft Services Agreement [1], the purpose of the agreement is to ""govern your use of Microsoft consumer online products and services"" [5]. It outlines the terms and conditions under which users can use Microsoft's services and products, including payment terms, software license, and dispute resolution [2, 3, 4].
+
+Therefore, the purpose of the Microsoft Services Agreement is to govern the use of Microsoft's consumer online products and services.
+
+Sources:
+
+[1] SOURCE: Microsoft Services Agreement:10
+[2] SOURCE: Microsoft Services Agreement:3
+[3] SOURCE: Microsoft Services Agreement:24
+[4] SOURCE: Microsoft Services Agreement:19
+[5] SOURCE: Microsoft Services Agreement:1",5,Microsoft Services Agreement:10; Microsoft Services Agreement:3; Microsoft Services Agreement:24; Microsoft Services Agreement:19; Microsoft Services Agreement:1,0,,,,,
+msa_002,microsoft_services_agreement,fact,Who owns the content that users upload to Microsoft services?,"According to the Microsoft Services Agreement [1] SOURCE: Microsoft Services Agreement:7, the owner of the content that users upload to Microsoft services is the user themselves.
+
+""Your Content. Many of our Services allow you to create, store or share Your Content or receive material from others. We don’t claim ownership of Your Content. Your Content remains yours and you are responsible for it."" [1]",5,Microsoft Services Agreement:7; Microsoft Services Agreement:34; Microsoft Services Agreement:23; Microsoft Services Agreement:16; Microsoft Services Agreement:56,0,,,,,
+msa_003,microsoft_services_agreement,fact,What responsibilities do users have when using Microsoft services?,"Based on the provided context, users have the following responsibilities when using Microsoft services:
+
+* Directing Microsoft to make Third-Party Apps and Services available to them [4]
+* Sharing their content or data with Third-Party Apps and Services [4]
+* Keeping their software up to date to continue using the Services [7b]
+* Agreeing to new terms by continuing to use the Services after being notified of changes [7a]
+* Closing their Microsoft account if they do not agree to new terms [7a]
+* Not relying on Microsoft for accuracy or timeliness of the Services, as use is at their own risk [12]
+* Bearing the entire risk of using the Services [12]
+
+These responsibilities are cited from sections 4, 7, and 12 of the Microsoft Services Agreement.",5,Microsoft Services Agreement:18; Microsoft Services Agreement:20; Microsoft Services Agreement:3; Microsoft Services Agreement:16; Microsoft Services Agreement:30,0,,,,,
+msa_004,microsoft_services_agreement,fact,What happens when a Microsoft account is closed?,"According to the context, when a Microsoft account is closed:
+
+* Your right to use the Microsoft account to access the Services stops immediately [2].
+* We'll delete Data or Your Content associated with your Microsoft account or will otherwise disassociate it from you and your Microsoft account (unless we are required by law to keep it, return it, or transfer it to you or a third party identified by you) [2].
+* You may lose access to products you've acquired [2].
+
+Sources:
+[1] Microsoft Services Agreement:14
+[2] Microsoft Services Agreement:15",5,Microsoft Services Agreement:14; Microsoft Services Agreement:15; Microsoft Services Agreement:12; Microsoft Services Agreement:13; Microsoft Services Agreement:26,0,,,,,
+msa_005,microsoft_services_agreement,fact,What rules are included in Microsoft's Code of Conduct?,"Based on the provided context, the rules included in Microsoft's Code of Conduct are:
+
+i. Don't do anything illegal, or try to generate or share content that is illegal. [2]
+ii. Don't engage in any activity that exploits, harms, or threatens to harm children. [2]
+iii. Don't send spam or engage in phishing, or try to generate or distribute malware. [2]
+
+These rules are stated in Section 3 of the Code of Conduct. [1, 2]",5,Microsoft Services Agreement:8; Microsoft Services Agreement:9; Microsoft Services Agreement:56; Microsoft Services Agreement:55; Microsoft Services Agreement:5,0,,,,,
+msa_006,microsoft_services_agreement,summary,What rights does Microsoft obtain over user content?,"Based on the provided context, specifically [1] and [5], Microsoft obtains the right to use, save, record, reproduce, broadcast, transmit, share, and display user content on a worldwide basis, without compensating the user, when the user shares their content with others through the Services [1]. This is stated in section 2.a of the Microsoft Services Agreement.
+
+Additionally, as stated in [5], Microsoft also has the right to use user content, including communications, postings, files, photos, documents, audio, digital works, livestreams, and videos, as described in the Privacy Statement [5].",5,Microsoft Services Agreement:7; Microsoft Services Agreement:22; Microsoft Services Agreement:23; Microsoft Services Agreement:54; Microsoft Services Agreement:5,0,,,,,
+msa_007,microsoft_services_agreement,summary,How does Microsoft handle privacy and user data?,"Based on the provided context, Microsoft handles privacy and user data as follows:
+
+* Microsoft collects user data, which includes content uploaded, stored, broadcast, created, generated, or shared through the Services [1].
+* Microsoft uses this data in accordance with the Microsoft Privacy Statement (https://go.microsoft.com/fwlink/?LinkId=521839), which describes the types of data collected, how it is used, and the legal bases for processing [1].
+* Microsoft informs users that they may share their content with others on a worldwide basis, and that others may use, save, record, reproduce, broadcast, transmit, share, and display the content without compensating the user [2].
+* Microsoft provides a notice and request for consent as referenced in the Privacy Statement, which allows users to opt-out of certain data collection and usage practices [3, 5].
+* When a Microsoft account is closed, Microsoft deletes or disassociates the associated data and content from the user, unless required by law to keep it, return it, or transfer it to the user or a third party [4].
+* Microsoft does not claim ownership of user content, and users are responsible for it [2].
+
+Therefore, Microsoft's handling of privacy and user data involves collecting and using data in accordance with the Privacy Statement, informing users of potential data sharing, and providing options for users to opt-out of certain practices.",5,Microsoft Services Agreement:5; Microsoft Services Agreement:7; Microsoft Services Agreement:16; Microsoft Services Agreement:15; Microsoft Services Agreement:6,0,,,,,
+msa_008,microsoft_services_agreement,reasoning,Why does Microsoft include a binding arbitration clause in its agreement?,"The Microsoft Services Agreement includes a binding arbitration clause in section 15. According to section 15, if a dispute arises between the user and Microsoft, the parties agree to try to resolve it informally for 60 days, and if that fails, to binding individual arbitration before the American Arbitration Association (""AAA"") under the Federal Arbitration Act (""FAA""). [2]
+
+This clause is included to provide an alternative dispute resolution mechanism that is faster and more cost-effective than litigation in court. By agreeing to arbitration, the parties can resolve disputes more efficiently and avoid the time and expense of court proceedings. [2]
+
+In particular, section 15 states that ""We hope we never have a dispute, but if we do, you and we agree to try for 60 days, upon receipt of a Notice of Dispute, to resolve it informally. If we can’t, you and we agree to binding individual arbitration before the American Arbitration Association (""AAA"") under the Federal Arbitration Act (""FAA""), and not to sue in court in front of a judge or jury."" [2]
+
+Therefore, the reason Microsoft includes a binding arbitration clause in its agreement is to provide a mechanism for resolving disputes efficiently and cost-effectively, and to avoid the time and expense of court proceedings. [2]",5,Microsoft Services Agreement:1; Microsoft Services Agreement:44; Microsoft Services Agreement:51; Microsoft Services Agreement:29; Microsoft Services Agreement:52,0,,,,,
+carpenter_001,carpenter_case,definition,What is cell-site location information (CSLI)?,"According to the context [1], [2], cell-site location information (CSLI) is defined as a time-stamped record generated each time a phone connects to a cell site. [1] states: ""Each time a phone connects to a cell site, it generates a time-stamped record known as cell-site location information (CSLI)."" [2] further explains that CSLI is related to a ""reasonable expectation of privacy"".",5,phone location privacy:1; phone location privacy:20; phone location privacy:21; phone location privacy:4; apple 10-K-2025:16,0,,,,,
+carpenter_002,carpenter_case,fact,How many location points were collected in Carpenter's case?,I don't know. The provided context does not specify the number of location points collected in Carpenter's case.,5,phone location privacy:16; phone location privacy:3; phone location privacy:17; phone location privacy:14; phone location privacy:20,1,,,,,
+carpenter_003,carpenter_case,fact,How did the government obtain Carpenter's location records?,,0,,0,,,,,
+carpenter_004,carpenter_case,summary,What did the Supreme Court rule about accessing CSLI records?,"The Supreme Court ruled that the Government must obtain a warrant, supported by probable cause, before accessing CSLI (cell-site location information) records. [1] and [5] 
+
+The Court specifically stated that an order issued under Section 2703(d) of the Act is not a permissible mechanism for accessing historical cell-site records. [1] 
+
+This ruling is based on the fact that such records contain historical location information, which is protected by the Fourth Amendment. [5]",5,phone location privacy:11; phone location privacy:9; phone location privacy:13; phone location privacy:31; phone location privacy:5,0,,,,,
+carpenter_005,carpenter_case,reasoning,Why did the Supreme Court say CSLI data raises privacy concerns?,"The Supreme Court said CSLI data raises privacy concerns because the government's acquisition of Carpenter's cell-site records was considered a Fourth Amendment search. This is stated in the syllabus [4] and the opinion [5], where it says ""The Government's acquisition of Carpenter's cell-site records was a Fourth Amendment search."" [1] and [2] discuss the specifics of the case, but [5] is the source that directly answers the question.",5,phone location privacy:31; phone location privacy:11; phone location privacy:9; phone location privacy:1; phone location privacy:3,0,,,,,
+carpenter_006,carpenter_case,reasoning,Why did the Court reject applying the third-party doctrine to CSLI?,"The Court rejected applying the third-party doctrine to CSLI because, in cases like this one, a subpoena for third-party documents was not a ""search"" to begin with, and the common law did not limit the government's authority to subpoena third parties. [1]",5,phone location privacy:23; Microsoft Services Agreement:51; phone location privacy:27; phone location privacy:11; phone location privacy:26,0,,,,,
+cross_001,cross_document,cross,How do Apple's privacy considerations compare with the privacy concerns discussed in the Carpenter case?,I don't know.,5,phone location privacy:3; phone location privacy:17; phone location privacy:21; phone location privacy:2; phone location privacy:20,1,,,,,
+cross_002,cross_document,cross,How do Apple's business risks relate to the privacy issues discussed in the Carpenter case?,I don't know.,5,apple 10-K-2025:10; apple 10-K-2025:16; phone location privacy:3; phone location privacy:21; apple 10-K-2025:20,1,,,,,
+cross_003,cross_document,cross,What similarities exist between Microsoft's privacy policies and the privacy principles discussed in the Carpenter decision?,"After reviewing the provided context, I have found the following similarities between Microsoft's privacy policies and the privacy principles discussed in the Carpenter decision:
+
+1. **Collection of location information**: Microsoft collects location information from users, as mentioned in the Privacy Statement [1]. Similarly, in the Carpenter decision, the Court held that the Government's acquisition of Carpenter's cell-site records was a Fourth Amendment search, which implies that the collection of location information is a sensitive issue [2].
+2. **Privacy expectations**: Microsoft's Privacy Statement emphasizes that users' privacy is important to them, and they process users' data based on the legal bases mentioned in the statement [1]. The Carpenter decision also discusses the concept of reasonable expectations of privacy, stating that when an individual ""seeks to preserve something as private,"" official intrusion into that sphere generally qualifies as a search and requires a warrant [2].
+3. **Notice and consent**: Microsoft's Privacy Statement mentions that in certain circumstances, they may provide separate notice and request consent as referenced in the statement [3, 5]. Similarly, in the Carpenter decision, the Court did not explicitly discuss notice and consent, but it is possible to infer that the Government's acquisition of Carpenter's cell-site records might have required notice and consent, although this is not explicitly stated in the context.
+
+These similarities suggest that Microsoft's privacy policies acknowledge the importance of users' privacy and the need for notice and consent in certain situations, which is consistent with the privacy principles discussed in the Carpenter decision.",5,Microsoft Services Agreement:5; phone location privacy:3; Microsoft Services Agreement:6; Microsoft Services Agreement:56; Microsoft Services Agreement:7,0,,,,,
+cross_004,cross_document,cross,How do legal privacy concerns in the Carpenter case relate to corporate privacy policies in the Microsoft Services Agreement?,,0,,0,,,,,
+unanswerable_001,none,unanswerable,What is Apple's stock price in 2026?,I don't know.,5,apple 10-K-2025:22; apple 10-K-2025:56; apple 10-K-2025:21; apple 10-K-2025:75; apple 10-K-2025:51,1,,,,,
+unanswerable_002,none,unanswerable,Who was the CEO of Microsoft when the Microsoft Services Agreement was first written?,I don't know.,5,Microsoft Services Agreement:10; Microsoft Services Agreement:24; Microsoft Services Agreement:19; Microsoft Services Agreement:12; Microsoft Services Agreement:1,1,,,,,
+unanswerable_003,none,unanswerable,What programming language was used to build the Microsoft services mentioned in the agreement?,I don't know.,5,Microsoft Services Agreement:10; Microsoft Services Agreement:24; Microsoft Services Agreement:19; Microsoft Services Agreement:1; Microsoft Services Agreement:55,1,,,,,
+unanswerable_004,none,unanswerable,What was Timothy Carpenter's exact home address?,I don't know.,5,phone location privacy:16; phone location privacy:3; phone location privacy:20; phone location privacy:21; phone location privacy:17,1,,,,,

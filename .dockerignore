@@ -1,0 +1,8 @@
+hf_cache/
+qdrant_storage/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.git/

@@ -1,0 +1,505 @@
+[
+  {
+    "id": "apple_001",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What are the main product categories Apple sells?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "apple_002",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What geographic segments does Apple report?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "apple_003",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What services does Apple offer to customers?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "apple_004",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What types of markets does Apple sell its products to?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "apple_005",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "How many employees does Apple report having?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "apple_006",
+    "doc": "apple_10k",
+    "type": "fact",
+    "question": "What are Apple's main distribution channels?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "apple_007",
+    "doc": "apple_10k",
+    "type": "summary",
+    "question": "What risks are associated with Apple's global supply chain?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "apple_008",
+    "doc": "apple_10k",
+    "type": "summary",
+    "question": "Why is innovation important for Apple's competitiveness?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "apple_009",
+    "doc": "apple_10k",
+    "type": "summary",
+    "question": "What macroeconomic factors could negatively affect Apple's business?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "apple_010",
+    "doc": "apple_10k",
+    "type": "definition",
+    "question": "What are forward-looking statements in Apple's 10-K report?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly describe what forward-looking statements are in Apple's 10-K report. It mentions forward-looking statements exist in the report but does not provide a definition or explanation of them. Therefore, based solely on the given information, I cannot provide a detailed answer about what forward-looking statements are in this context. [1], [2], [3]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 68,
+        "preview": "nnual Report (Form 10-K) of Apple Inc. for the year ended September 27, 2025. /s/ Ernst & Young LLP San Jose, California October 31, 2025 Exhibit 31.1 CERTIFICATION I, Timothy D. Cook, certify that: 1. I have reviewed this annual report on Form 10-K of Apple Inc.; 2. Based on my knowledge, this repo…"
+      },
+      {
+        "idx": 2,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 8,
+        "preview": "l results may differ significantly from the results discussed in the forward-looking statements. Factors that might cause such differences include, but are not limited to, those discussed in Part I, Item 1 A of this Form 10-K under the heading “Risk Factors.” The Company assumes no obligation to rev…"
+      },
+      {
+        "idx": 3,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 71,
+        "preview": "2025 By: /s/ Timothy D. Cook Timothy D. Cook Chief Executive Officer Exhibit 31.2 CERTIFICATION I, Kevan Parekh, certify that: 1. I have reviewed this annual report on Form 10-K of Apple Inc.; 2. Based on my knowledge, this report does not contain any untrue statement of a material fact or omit to s…"
+      }
+    ]
+  },
+  {
+    "id": "msa_001",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "What is the purpose of the Microsoft Services Agreement?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly state the purpose of the Microsoft Services Agreement. It outlines various sections and terms of the agreement but does not provide a clear statement of its overall purpose. [1], [2], [3]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 10,
+        "preview": "es Agreement https://www.microsoft.com/en-us/servicesagreement/ 3/30 Using the Services & Support 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 4/30 4."
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 3,
+        "preview": "14268 words Microsoft Services Agreement IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 . IT AFFECTS HOW DISPUTES ARE RESOLVED. These terms (“Terms”) cover the use of those Microsoft consu…"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 24,
+        "preview": "icrosoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 7/30 Payment Terms 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 8/30 9."
+      }
+    ]
+  },
+  {
+    "id": "msa_002",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "Who owns the content that users upload to Microsoft services?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly state who owns the content that users upload to Microsoft services. The context mentions that Microsoft does not claim ownership of the content and that users remain responsible for it, but it does not specify ownership. [1]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 7,
+        "preview": "separate notice and request your consent as referenced in the Privacy Statement. 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 2/30 Your Content 2. Your Content. Many of our Services allow you to create, store or share Your Content or receive materi…"
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 34,
+        "preview": "n you download through any Store owned or operated by Microsoft or its affiliates (excluding the Office Store). For clarity, these Terms cover the use of, and services provided by, Microsoft Services. Section 5"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 23,
+        "preview": "rough certain Stores owned or operated by Microsoft or its affiliates (including, but not limited to the Office Store, Microsoft Store on Windows and Microsoft Store on Xbox) are subject to section 14 .b.i below. a. If you comply with these Terms, we grant you the right to install and use one copy o…"
+      }
+    ]
+  },
+  {
+    "id": "msa_003",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "What responsibilities do users have when using Microsoft services?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly detail the specific responsibilities of users when using Microsoft services. It mentions that Microsoft is not responsible for disruptions, requires users to agree to updated terms, and advises regular backups, but it does not list out specific user responsibilities directly. [1], [2]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 18,
+        "preview": "any issues arising out of your use of them. Microsoft is not responsible or liable to you or others for information or services provided by any Third-Party Apps and Services. Service Availability 6. Service Availability. a. The Services, Third-Party Apps and Services, or material or products offered…"
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 20,
+        "preview": "Third-Party Apps and Services. 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 6/30 Updates to the Services or Software, and Changes to These Terms 7. Updates to the Services or Software, and Changes to These Terms. a. We may change these Terms at any…"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 3,
+        "preview": "14268 words Microsoft Services Agreement IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 . IT AFFECTS HOW DISPUTES ARE RESOLVED. These terms (“Terms”) cover the use of those Microsoft consu…"
+      }
+    ]
+  },
+  {
+    "id": "msa_004",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "What happens when a Microsoft account is closed?",
+    "answer": "When a Microsoft account is closed, a few things happen:\n\n1. Your right to use the Microsoft account to access the Services stops immediately.\n2. Data or Your Content associated with your Microsoft account will be deleted or disassociated from you and your Microsoft account, unless required by law to keep it, return it, or transfer it.\n3. You may lose access to products you've acquired.\n4. If you have no other account able to access the Services, your Services may be canceled immediately.\n\nReference: [1], [2]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 14,
+        "preview": "o be bound by these Terms and are responsible for all use of the Microsoft account or Services, including purchases, whether the minor’s account is now open or created later. iv. Closing Your Account. 1. You can cancel specific Services or close your Microsoft account at any time and for any reason.…"
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 15,
+        "preview": "ease see section 4 .a.iv.2 below for an explanation as to what happens when your Microsoft account is closed. Logging back in during the suspension period will reactivate your Microsoft account. 2. If your Microsoft account is closed (whether by you or us), a few things happen. First, your right to …"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 12,
+        "preview": "link/p/?linkid=2086738 or in an offer for a paid portion of the Services. If you don’t sign in during this time, we will assume your Microsoft account is inactive and will close it for you. Please see section 4"
+      }
+    ]
+  },
+  {
+    "id": "msa_005",
+    "doc": "microsoft_services_agreement",
+    "type": "fact",
+    "question": "What rules are included in Microsoft's Code of Conduct?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "msa_006",
+    "doc": "microsoft_services_agreement",
+    "type": "summary",
+    "question": "What rights does Microsoft obtain over user content?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "msa_007",
+    "doc": "microsoft_services_agreement",
+    "type": "summary",
+    "question": "How does Microsoft handle privacy and user data?",
+    "answer": "Microsoft handles privacy and user data by collecting and using data from users' devices and activities within their services, as detailed in the Privacy Statement linked [1]. The company requires users to read and agree to the Privacy Statement, which outlines how data is collected, used, and disclosed. Microsoft grants itself a license to use user content for various purposes, including improving its services, but does not use personal communications for advertising. Users can access their exportable data through a privacy dashboard or contact support if needed [1]. [2] supports the statement that Microsoft provides tools for users to manage their data, including the ability to export certain data. [3] indicates that when users interact with third-party apps and services, their data may also be shared with those entities, as per their own policies. [1], [2], [3]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 5,
+        "preview": "AI Experiences AI Services Communications Services Binding Arbitration and Class Action Waiver Miscellaneous NOTICES STANDARD APPLICATION LICENSE TERMS Covered Services Your Privacy 1. Your Privacy. Your privacy is important to us. Please read the Microsoft Privacy Statement (https://go.microsoft.co…"
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 7,
+        "preview": "separate notice and request your consent as referenced in the Privacy Statement. 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 2/30 Your Content 2. Your Content. Many of our Services allow you to create, store or share Your Content or receive materi…"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 16,
+        "preview": "oducts you’ve acquired. If you have canceled your Microsoft account and have no other account able to access the Services your Services may be canceled immediately. Using Third-Party Apps and Services 5. Using Third-Party Apps and Services. The Services may allow you to access or acquire products, s…"
+      }
+    ]
+  },
+  {
+    "id": "msa_008",
+    "doc": "microsoft_services_agreement",
+    "type": "reasoning",
+    "question": "Why does Microsoft include a binding arbitration clause in its agreement?",
+    "answer": "I don't know.\n\nThe provided context does not explicitly state the reasons why Microsoft includes a binding arbitration clause in its agreement. The context only describes the arbitration process and the types of disputes covered under it [2].",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 1,
+        "preview": "Published: July 30, 2025 Effective: September 30, 2025 Introduction to the Microsoft Services Agreement The Microsoft Services Agreement is an agreement between you and Microsoft (or one of its affiliates) that governs your use of Microsoft consumer online products and services. We understand that y…"
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 44,
+        "preview": "ww.microsoft.com/en-us/servicesagreement/ 20/30 Binding Arbitration and Class Action Waiver 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 21/30 15. Binding Arbitration and Class Action Waiver If You Live In (or, If a Business, Your Principal Place o…"
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 51,
+        "preview": "on 15 .b. If you do, the most recent version of section 15 before the change you rejected will apply. g. Severability. If, after exhaustion of all appeals, a court finds any part of this section 15 unenforceable as to any claim or request for a remedy, then the parties agree to arbitrate all claims …"
+      }
+    ]
+  },
+  {
+    "id": "carpenter_001",
+    "doc": "carpenter_case",
+    "type": "definition",
+    "question": "What is cell-site location information (CSLI)?",
+    "answer": "Cell-site location information (CSLI) is any violation of a reasonable expectation of privacy. Each time a phone connects to a cell site, it generates a time-stamped record known as CSLI. Wireless carriers collect and store this information for their own business purposes. [1]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "phone location privacy",
+        "chunk_id": 1,
+        "preview": "1 (Slip Opinion) OCTOBER TERM, 2017 Syllabus NOTE: Where it is feasible, a syllabus (headnote) will be released, as is being done in connection with this case, at the time the opinion is issued. The syllabus constitutes no part of the opinion of the Court but has been prepared by the Reporter of Dec…"
+      },
+      {
+        "idx": 2,
+        "source_id": "phone location privacy",
+        "chunk_id": 20,
+        "preview": "read to mean “any violation of a reasonable expectation of privacy.” Thus, the Telecommunications Act is insufficient be­ cause it does not give Carpenter a property right in the cell-site records. Section 222"
+      },
+      {
+        "idx": 3,
+        "source_id": "phone location privacy",
+        "chunk_id": 21,
+        "preview": "an “any violation of a reasonable expectation of privacy.” Thus, the Telecommunications Act is insufficient be­ cause it does not give Carpenter a property right in the cell-site records. Section 222 , titled “Privacy of customer information,” protects customers’ privacy by preventing cell-phone com…"
+      }
+    ]
+  },
+  {
+    "id": "carpenter_002",
+    "doc": "carpenter_case",
+    "type": "fact",
+    "question": "How many location points were collected in Carpenter's case?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "carpenter_003",
+    "doc": "carpenter_case",
+    "type": "fact",
+    "question": "How did the government obtain Carpenter's location records?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "carpenter_004",
+    "doc": "carpenter_case",
+    "type": "summary",
+    "question": "What did the Supreme Court rule about accessing CSLI records?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "carpenter_005",
+    "doc": "carpenter_case",
+    "type": "reasoning",
+    "question": "Why did the Supreme Court say CSLI data raises privacy concerns?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "carpenter_006",
+    "doc": "carpenter_case",
+    "type": "reasoning",
+    "question": "Why did the Court reject applying the third-party doctrine to CSLI?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "cross_001",
+    "doc": "cross_document",
+    "type": "cross",
+    "question": "How do Apple's privacy considerations compare with the privacy concerns discussed in the Carpenter case?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "cross_002",
+    "doc": "cross_document",
+    "type": "cross",
+    "question": "How do Apple's business risks relate to the privacy issues discussed in the Carpenter case?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "cross_003",
+    "doc": "cross_document",
+    "type": "cross",
+    "question": "What similarities exist between Microsoft's privacy policies and the privacy principles discussed in the Carpenter decision?",
+    "answer": null,
+    "error": "500 Server Error: Internal Server Error for url: http://localhost:8000/ask"
+  },
+  {
+    "id": "cross_004",
+    "doc": "cross_document",
+    "type": "cross",
+    "question": "How do legal privacy concerns in the Carpenter case relate to corporate privacy policies in the Microsoft Services Agreement?",
+    "answer": "I don't know.\n\nThe provided context discusses the legal privacy concerns in the Carpenter case regarding the Fourth Amendment and cell-site location information. It does not explicitly provide a direct link or comparison between these legal privacy concerns and corporate privacy policies in the Microsoft Services Agreement. The Microsoft Services Agreement mentions the Privacy Statement, which describes data collection and privacy practices, but it does not explicitly relate these practices to the Carpenter case or provide a specific comparison to corporate privacy policies in terms of the Carpenter case's legal implications. [1], [2]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 5,
+        "preview": "AI Experiences AI Services Communications Services Binding Arbitration and Class Action Waiver Miscellaneous NOTICES STANDARD APPLICATION LICENSE TERMS Covered Services Your Privacy 1. Your Privacy. Your privacy is important to us. Please read the Microsoft Privacy Statement (https://go.microsoft.co…"
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 6,
+        "preview": "ide separate notice and request your consent as referenced in the Privacy Statement. 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 2/30 Your Content 2."
+      },
+      {
+        "idx": 3,
+        "source_id": "phone location privacy",
+        "chunk_id": 3,
+        "preview": "med, holding that Carpen­ ter lacked a reasonable expectation of privacy in the location infor­ mation collected by the FBI because he had shared that information with his wireless carriers. Held: 1. The Government’s acquisition of Carpenter’s cell-site records was a Fourth Amendment search. Pp. 4–1…"
+      }
+    ]
+  },
+  {
+    "id": "unanswerable_001",
+    "doc": "none",
+    "type": "unanswerable",
+    "question": "What is Apple's stock price in 2026?",
+    "answer": "I don't know.\n\nThe provided context does not contain any information about Apple's stock price in 2026. The data provided only goes up to September 27, 2025, and does not extend to the year 2026. [1], [2], and [3] all refer to the financial and stock performance up to 2025 but do not give a forecast or specify the stock price for the following year.",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 22,
+        "preview": "$ 132 $ 136 $ 155 $ 208 $ 234 S&P 500 Index $ 100 $ 137 $ 115 $ 136 $ 185 $ 217 Dow Jones U.S. Technology Total Stock Market Index $ 100 $ 147 $ 107 $ 147 $ 220 $ 287 Item 6 . [Reserved] Apple Inc. | 2025 Form 10-K | 20 Item 7 . Management’s Discussion and Analysis of Financial Condition and Results…"
+      },
+      {
+        "idx": 2,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 56,
+        "preview": "or October 31, 2025 RONALD D. SUGAR /s/ Susan L. Wagner Director October 31, 2025 SUSAN L. WAGNER Apple Inc. | 2025 Form 10-K | 58 DESCRIPTION OF THE REGISTRANT’S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 As of September 27, 2025, Apple Inc. (“Apple” or the …"
+      },
+      {
+        "idx": 3,
+        "source_id": "apple 10-K-2025",
+        "chunk_id": 21,
+        "preview": "l condition and operating results for that reporting period could be materially adversely affected. Item 4 . Mine Safety Disclosures Not applicable. Apple Inc. | 2025 Form 10-K | 18 PART II Item 5 . Market for Registrant’s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Sec…"
+      }
+    ]
+  },
+  {
+    "id": "unanswerable_002",
+    "doc": "none",
+    "type": "unanswerable",
+    "question": "Who was the CEO of Microsoft when the Microsoft Services Agreement was first written?",
+    "answer": "I don't know. [1] [2] [3]",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 10,
+        "preview": "es Agreement https://www.microsoft.com/en-us/servicesagreement/ 3/30 Using the Services & Support 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 4/30 4."
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 24,
+        "preview": "icrosoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 7/30 Payment Terms 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 8/30 9."
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 19,
+        "preview": "ng Third-Party Apps and Services. 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 6/30 Updates to the Services or Software, and Changes to These Terms 7."
+      }
+    ]
+  },
+  {
+    "id": "unanswerable_003",
+    "doc": "none",
+    "type": "unanswerable",
+    "question": "What programming language was used to build the Microsoft services mentioned in the agreement?",
+    "answer": "I don't know.\n\nThe provided context does not contain any information about the programming languages used to build Microsoft services. [1], [2], and [3] focus on agreement terms, payment, and third-party apps, but do not mention programming languages.",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 10,
+        "preview": "es Agreement https://www.microsoft.com/en-us/servicesagreement/ 3/30 Using the Services & Support 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 4/30 4."
+      },
+      {
+        "idx": 2,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 24,
+        "preview": "icrosoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 7/30 Payment Terms 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 8/30 9."
+      },
+      {
+        "idx": 3,
+        "source_id": "Microsoft Services Agreement",
+        "chunk_id": 19,
+        "preview": "ng Third-Party Apps and Services. 2025/11/19 21:33 Microsoft Services Agreement https://www.microsoft.com/en-us/servicesagreement/ 6/30 Updates to the Services or Software, and Changes to These Terms 7."
+      }
+    ]
+  },
+  {
+    "id": "unanswerable_004",
+    "doc": "none",
+    "type": "unanswerable",
+    "question": "What was Timothy Carpenter's exact home address?",
+    "answer": "I don't know. The provided context does not contain Timothy Carpenter's exact home address. [1], [2], and [3] discuss legal and privacy aspects related to Carpenter's case but do not provide his home address.",
+    "citations": [
+      {
+        "idx": 1,
+        "source_id": "phone location privacy",
+        "chunk_id": 16,
+        "preview": "389 U. S., at 348. The Court concluded that this was a “search” because the officers “violated the privacy upon which [the defendant] justifiably relied while using the telephone booth.” Id., at 353. Although the device did not physically penetrate the booth, the Court overruled Olmstead and held th…"
+      },
+      {
+        "idx": 2,
+        "source_id": "phone location privacy",
+        "chunk_id": 3,
+        "preview": "med, holding that Carpen­ ter lacked a reasonable expectation of privacy in the location infor­ mation collected by the FBI because he had shared that information with his wireless carriers. Held: 1. The Government’s acquisition of Carpenter’s cell-site records was a Fourth Amendment search. Pp. 4–1…"
+      },
+      {
+        "idx": 3,
+        "source_id": "phone location privacy",
+        "chunk_id": 20,
+        "preview": "read to mean “any violation of a reasonable expectation of privacy.” Thus, the Telecommunications Act is insufficient be­ cause it does not give Carpenter a property right in the cell-site records. Section 222"
+      }
+    ]
+  }
+]
