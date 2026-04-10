@@ -277,7 +277,8 @@ Make sure Docker Desktop is running before executing the command.
 
 
 
-## Running Qdrant
+## Running Qdrant (Optional / Advanced)
+This is useful if you only want to run the vector database separately for debugging or development.
 
 If running locally:
 
