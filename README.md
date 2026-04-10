@@ -124,16 +124,30 @@ The Streamlit UI shows:
 
 This makes the system suitable for live academic or industrial demonstrations.
 
+## Prerequisites
+
+Before running the system, install the following:
+
+- Git  
+- Docker Desktop (make sure it is running before use)  
+- Python 3.10+  
+- Ollama (required for local LLM)
+
+After installing Ollama, pull the model:
+
+```bash
+ollama pull qwen2.5:7b
+```
+
 ## Requirements
 
-Recommended environment:
+Backend:
+- fastapi
+- qdrant-client
+- sentence-transformers
 
-* Python 3.10+
-* Qdrant
-* FastAPI
-* Streamlit
-* sentence-transformers
-* qdrant-client
+Frontend:
+- streamlit
 
 ### Language Model
 
@@ -155,7 +169,7 @@ The default configuration used in the final demo is:
 
 ```bash
 git clone https://github.com/kewan0824/rag-system-demo.git
-cd rag-system
+cd rag-system-demo
 ```
 
 ### 2. Create and activate a virtual environment
