@@ -154,7 +154,7 @@ The default configuration used in the final demo is:
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/kewan0824/rag-system-demo.git
 cd rag-system
 ```
 
